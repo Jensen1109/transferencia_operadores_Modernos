@@ -1,7 +1,7 @@
 // app1.js
 
 import promptSync from "prompt-sync";
-import { crearEstudiante } from "./modules/crearusuario.js";
+import { crearEstudiante } from "./modules/crearEstudiante.js";
 
 const prompt = promptSync();
 

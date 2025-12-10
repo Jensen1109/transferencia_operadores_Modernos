@@ -1,7 +1,7 @@
 // app3.js
 
 import promptSync from "prompt-sync";
-import { procesarCompra } from "./modules/procesarcompra.js";
+import { procesarCompra } from "./modules/procesarCompra.js";
 
 const prompt = promptSync();
 

@@ -1,6 +1,6 @@
 // app2.js
 
-import { fusionarCatalogos } from "./modules/funcionarcatalogos.js";
+import { fusionarCatalogos } from "./modules/fusionarCatalogos.js";
 import promptSync from "prompt-sync";
 
 const prompt = promptSync();
